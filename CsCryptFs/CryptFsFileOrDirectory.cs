@@ -165,7 +165,7 @@ public class CryptFsFileOrDirectory : IVirtualFileOrDirectory
         }
         if (name == "." || name == "..")
         {
-            throw new ArgumentException($"Special directory '{nameof(name)}' is not supported", nameof(name));
+            throw new ArgumentException($"Special directory '{name}' is not supported", nameof(name));
         }
     }
 }
